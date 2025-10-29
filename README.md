@@ -1,4 +1,4 @@
-<h1 align="center">👋 Hi, I'm Sorin Markow</h1>
+<h1 align="center">👋 Hi, I'm S████████ Markov</h1>
 
 <p align="center">
   🇫🇷 French Web & Game Developer <br/>
@@ -10,7 +10,7 @@
 
 ### 🧩 About Me
 
-Hi there! I’m **Sorin Markow**, a French developer who loves combining **code and creativity**.  
+Hi there! I’m **S██████ Markov**, a French developer who loves combining **code and creativity**.  
 I enjoy building things that are both **fun and functional** — from web apps to tiny pixel games.  
 My main focus is on **JavaScript** for the web and **Lua** for scripting and game development.
 
